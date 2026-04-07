@@ -1,0 +1,8 @@
+{
+    "rewrites": [
+          {
+                  "source": "/(.*)",
+                  "destination": "https://base-ai-performance-coach-1021220151460.us-west1.run.app/$1"
+          }
+    ]
+}
